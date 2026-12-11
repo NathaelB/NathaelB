@@ -12,7 +12,7 @@ Building IAM infrastructure at [Cloud-IAM](https://cloud-iam.com). Creator and m
 ### [FerrisKey](https://github.com/ferriskey/ferriskey), an IAM platform in Rust
 Open source, Keycloak compatible identity provider built around hexagonal architecture and strict static dispatch. Designed for multi tenant deployments where correctness and performance both matter, with no dynamic dispatch overhead and no runtime surprises. Apache 2.0, running in production at Cloud-IAM.
 
-### [Autharie](https://github.com/ferrislabs/autharie), an open source IAM as a Service platform in Rust
+### [Autharie](https://github.com/autharie/autharie), an open source IAM as a Service platform in Rust
 Fully open source IAM as a Service platform. Where FerrisKey is the identity engine itself, Autharie targets the "as a service" layer: infrastructure and operations designed to be run as a managed offering rather than self hosted.
 
 ### [Mestier](https://github.com/ferrislabs/mestier), an open source ERP/CRM
